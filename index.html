@@ -40,7 +40,6 @@
         <div class="meta">Robot safety</div>
         <div><h3>Anticipating indirect hazards</h3>
           <p>I study whether a robot can anticipate what happens to nearby objects as it completes a task. Moving a support can be a successful grasp and still cause another object to fall.</p>
-          <figure><img src="assets/support-removal.svg" alt="A ball falls when a robot moves the block beneath it."><figcaption>Illustrative simulation of a support moving beneath a ball. The risk is to the object outside the gripper.</figcaption></figure>
         </div>
       </article>
     </section>
@@ -69,10 +68,6 @@
         <div>
           <p class="meta">Robot failure detection</p><h3>RoboCop</h3>
           <p>I experimented with early-exit strategies for RoboCop, testing when the model can stop computing and still identify a failed action.</p>
-          <figure>
-            <video controls playsinline preload="none" poster="assets/cube-transfer.jpg" aria-label="SO-101 robot attempting to transfer a blue cube"><source src="assets/cube-transfer.mp4" type="video/mp4"></video>
-            <figcaption>Example input from Metric AI’s SO-101 recordings. The task is to move the blue cube onto the plate.</figcaption>
-          </figure>
           <figure class="prediction"><figcaption>Failure-detection example · pouring coffee, 25.5–29.5 s</figcaption>
             <div><span>Failed</span><meter min="0" max="1" value="0.6889" aria-label="Failed probability"></meter><span>68.9%</span></div>
             <div><span>Completed</span><meter min="0" max="1" value="0.2963" aria-label="Completed probability"></meter><span>29.6%</span></div>
@@ -86,13 +81,6 @@
           <ol class="pipeline" aria-label="Ayb adaptation stages"><li>Tokenizer adaptation</li><li>Continued pretraining</li><li>SFT</li></ol>
           <p><strong>61.64% on ArmBench</strong> for Ayb-9B at release.</p>
           <div class="links"><a href="https://huggingface.co/blog/Metric-AI/ayb-05-intro">Release report</a><a href="https://huggingface.co/Metric-AI/Ayb-0.5-9B">9B model</a></div>
-        </div>
-        <div>
-          <p class="meta">Bimanual manipulation</p><h3>RoboEval</h3>
-          <p>I contributed to Metric AI Lab’s entry in the CoRL 2026 Diagnostic Bimanual Challenge. Our system estimated object poses from images and used a scripted controller for each of the eight two-arm tasks.</p>
-          <ol class="pipeline" aria-label="RoboEval policy"><li>Camera observations</li><li>Pose estimate</li><li>Two-arm control</li></ol>
-          <p><strong>Second place at CoRL 2026</strong> with a RoboEval Diagnostic Score of 0.982.</p>
-          <div class="links"><a href="https://robo-eval.github.io/challenge.html">Challenge</a><a href="https://github.com/Metric-AI-Lab/roboeval-bimanual-2026">Code</a><a href="https://huggingface.co/Metric-AI/roboeval-bimanual-2026">Weights</a></div>
         </div>
         <div>
           <p class="meta">Evaluation and retrieval</p><h3>ArmBench-LLM and ATE-2</h3>

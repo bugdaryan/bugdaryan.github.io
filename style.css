@@ -51,8 +51,6 @@ strong { color: var(--ink); }
 }
 
 figure { margin: 1.1rem 0; }
-figure img, figure video { display: block; width: 100%; border-radius: .25rem; }
-video { aspect-ratio: 4 / 3; background: #252923; }
 figcaption { margin-top: .4rem; color: var(--muted); font-size: .85rem; }
 .pipeline { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; list-style: none; padding: .8rem; margin: 1rem 0; background: #edf0e8; color: #344b3c; font-size: .85rem; }
 .pipeline li + li::before { content: "→"; margin-right: .4rem; }
