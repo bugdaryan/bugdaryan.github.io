@@ -50,16 +50,9 @@ strong { color: var(--ink); }
   article .meta { display: flex; gap: .8rem; }
 }
 
-figure { margin: 1.1rem 0; }
-figcaption { margin-top: .4rem; color: var(--muted); font-size: .85rem; }
 .pipeline { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; list-style: none; padding: .8rem; margin: 1rem 0; background: #edf0e8; color: #344b3c; font-size: .85rem; }
 .pipeline li + li::before { content: "→"; margin-right: .4rem; }
 @media (max-width: 42rem) {
   header { gap: .5rem; }
   nav { gap: .35rem .9rem; }
 }
-.prediction { padding: .8rem 1rem; background: #edf0e8; }
-.prediction figcaption { margin: 0 0 .5rem; font-weight: 600; }
-.prediction div { display: grid; grid-template-columns: 5rem 1fr 3rem; align-items: center; gap: .6rem; font-size: .8rem; font-variant-numeric: tabular-nums; }
-.prediction meter { width: 100%; accent-color: var(--accent); }
-.prediction div span:last-child { text-align: right; }
