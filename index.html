@@ -10,15 +10,17 @@
 <body>
   <header>
     <a class="signature" href="#about" aria-label="Spartak Bughdaryan, introduction">SB<span>.</span></a>
-    <nav aria-label="Main navigation"><a href="#papers">Research</a><a href="#projects">Projects</a><a href="#talks">Talks</a><a href="#background">Background</a></nav>
+    <nav aria-label="Main navigation"><a href="#research">Research</a><a href="#papers">Publications</a><a href="#projects">Projects</a><a href="#talks">Talks</a><a href="#teaching">Teaching</a><a href="#background">Background</a></nav>
   </header>
   <main>
     <section id="about" aria-labelledby="name">
       <p class="location">Research scientist · Yerevan, Armenia</p>
       <h1 id="name">Spartak Bughdaryan</h1>
-      <p class="intro">I work on world models and vision-language-action systems at <a href="https://www.metricailab.com/">Metric AI Lab</a>.</p>
-      <p class="bio">I also build language models for Armenian. My collaborators and I have released models that can answer questions in Armenian, embeddings for finding relevant passages, and benchmarks for measuring how well these systems work.</p>
+      <p class="intro">I am a researcher at <a href="https://www.metricailab.com/">Metric AI Lab</a>, working on reliable and efficient multimodal AI for robotics.</p>
+      <p class="bio">My research focuses on vision-language-action models, robot failure detection, and efficient decision models. I also lead research on foundation model adaptation for low-resource languages, particularly Armenian.</p>
       <div class="links" aria-label="Contact and research profiles">
+        <a href="assets/Spartak-Bughdaryan-CV.pdf" download>Download CV (PDF)</a>
+        <a href="https://www.linkedin.com/in/spartak-bughdaryan/">LinkedIn</a>
         <a href="mailto:spartak@metric.am">Email</a>
         <a href="https://github.com/bugdaryan">GitHub</a>
         <a href="https://huggingface.co/bugdaryan">Hugging Face</a>
@@ -26,44 +28,77 @@
         <a href="https://scholar.google.com/citations?user=mudvvecAAAAJ&amp;hl=en">Google Scholar</a>
       </div>
     </section>
+    <section id="research" aria-labelledby="research-heading">
+      <h2 id="research-heading">Ongoing research</h2>
+      <article>
+        <div class="meta">World models</div>
+        <div><h3>What changes when a robot acts?</h3>
+          <p>I build action-conditioned world models that predict how a scene will change after a robot moves. I train predictors on manipulation demonstrations and test whether changing the proposed action changes the predicted future.</p>
+        </div>
+      </article>
+      <article>
+        <div class="meta">Robot safety</div>
+        <div><h3>Anticipating indirect hazards</h3>
+          <p>I study whether a robot can anticipate what happens to nearby objects as it completes a task. Moving a support can be a successful grasp and still cause another object to fall.</p>
+          <figure><img src="assets/support-removal.svg" alt="A ball falls when a robot moves the block beneath it."><figcaption>Illustrative simulation of a support moving beneath a ball. The risk is to the object outside the gripper.</figcaption></figure>
+        </div>
+      </article>
+    </section>
     <section id="papers" aria-labelledby="papers-heading">
-      <h2 id="papers-heading">Research</h2>
-      <article>
-        <div class="meta"><span class="review-status">Under review</span><span>RSS 2027</span></div>
-        <div><h3>Adaptive Depth in Small Decision Models for Robot Failure Monitoring</h3>
-          <p>We tested whether RoboCop could stop processing a video early when it was already confident about the robot’s progress. In our evaluation, this reduced estimated inference cost by about 10%, while failure recall and false-alarm rates stayed within 0.3 percentage points of the full model.</p>
-        </div>
-      </article>
-      <article>
-        <div class="meta"><span class="review-status">Under review</span><span>RSS 2027</span></div>
-        <div><h3>HiddenHazard: Evaluating Robotic Safety under Indirect Physical Hazards</h3>
-          <p>Can a robot anticipate what might fall when it moves an object? We built a benchmark of 300 tasks across 20 simulated environments to test whether vision-language agents can anticipate hazards, take preventive action, and still finish the task.</p>
-        </div>
-      </article>
+      <h2 id="papers-heading">Published papers</h2>
       <article>
         <div class="meta"><time>2026</time><span>LoResLM at EACL</span></div>
         <div><h3><a href="https://aclanthology.org/2026.loreslm-1.31/">Less is More: Adapting Text Embeddings for Low-Resource Languages with Small Scale Noisy Synthetic Data</a></h3>
           <p class="authors">Zaruhi Navasardyan, <strong>Spartak Bughdaryan</strong>, Bagrat Minasyan, Hrant Davtyan</p>
-          <p>We found that an Armenian text encoder trained on 10,000 roughly translated examples matched the performance of one trained on about a million.</p>
-          <div class="links"><a href="https://aclanthology.org/2026.loreslm-1.31/">Paper</a><a href="https://arxiv.org/abs/2603.22290">arXiv</a><a href="https://github.com/Metric-AI-Lab/ArmBench-TextEmbed">Benchmark code</a></div>
+          <p>I worked on the Armenian embedding models and their evaluation. We found that an Armenian text encoder trained on 10,000 roughly translated examples matched the performance of one trained on about a million.</p>
+          <div class="links"><a href="https://aclanthology.org/2026.loreslm-1.31/">Paper</a><a href="https://arxiv.org/abs/2603.22290">arXiv</a><a href="https://github.com/Metric-AI-Lab/ArmBench-TextEmbed">Benchmark code</a><a href="https://huggingface.co/Metric-AI/armenian-text-embeddings-2-base">Model</a></div>
         </div>
       </article>
       <article>
         <div class="meta"><time>2024</time><span>BioNLP at ACL</span></div>
         <div><h3><a href="https://aclanthology.org/2024.bionlp-1.23/">Large Language Models for Biomedical Knowledge Graph Construction: Information extraction from EMR notes</a></h3>
           <p class="authors">Vahan Arsenyan, <strong>Spartak Bughdaryan</strong>, Fadi Shaya, Kent Wilson Small, Davit Shahnazaryan</p>
-          <p>We compared 12 language models on their ability to turn clinical notes into a graph of diseases, treatments, and related findings, checking what they missed and what they invented.</p>
+          <p>For my master’s thesis, I developed methods for extracting knowledge graphs from clinical notes. In this study, we compared 12 language models on their ability to turn clinical notes into a graph of diseases, treatments, and related findings, checking what they missed and what they invented.</p>
           <div class="links"><a href="https://aclanthology.org/2024.bionlp-1.23/">Paper</a><a href="https://arxiv.org/abs/2301.12473">arXiv</a></div>
         </div>
       </article>
     </section>
     <section id="projects" aria-labelledby="projects-heading">
-      <h2 id="projects-heading">Selected projects</h2>
+      <h2 id="projects-heading">Featured projects</h2>
       <div class="projects">
-        <div><p class="meta">Robot monitoring</p><h3>RoboCop v0.1</h3><p>I contributed to this 4B-parameter model at Metric AI Lab. It watches video of a robot at work and estimates how far the task has progressed, whether it succeeded, and whether something went wrong.</p></div>
-        <div><p class="meta">Language models</p><h3><a href="https://huggingface.co/blog/Metric-AI/ayb-05-intro">Ayb</a></h3><p>We expanded the tokenizer with Armenian vocabulary, continued pretraining on Armenian and English, and tuned the models to follow instructions. We released three sizes (0.8B, 4B, and 9B). The smallest is intended for uses such as correcting text from speech recognition or OCR.</p></div>
-        <div><p class="meta">Evaluation</p><h3><a href="https://huggingface.co/blog/Metric-AI/armbench-llm">ArmBench-LLM</a></h3><p>We compare models across 24 Armenian tasks, from answering questions about history and literature to correcting text. The release includes a breakdown of what each evaluation cost, so readers can compare accuracy with the cost of obtaining it.</p></div>
-        <div><p class="meta">Retrieval</p><h3><a href="https://huggingface.co/blog/Metric-AI/ate-2">ATE-2</a></h3><p>Armenian text embedding models released with training data and a benchmark for testing how well a query retrieves a relevant passage.</p></div>
+        <div>
+          <p class="meta">Robot failure detection</p><h3>RoboCop</h3>
+          <p>I experimented with early-exit strategies for RoboCop, testing when the model can stop computing and still identify a failed action.</p>
+          <figure>
+            <video controls playsinline preload="none" poster="assets/cube-transfer.jpg" aria-label="SO-101 robot attempting to transfer a blue cube"><source src="assets/cube-transfer.mp4" type="video/mp4"></video>
+            <figcaption>Example input from Metric AI’s SO-101 recordings. The task is to move the blue cube onto the plate.</figcaption>
+          </figure>
+          <figure class="prediction"><figcaption>Failure-detection example · pouring coffee, 25.5–29.5 s</figcaption>
+            <div><span>Failed</span><meter min="0" max="1" value="0.6889" aria-label="Failed probability"></meter><span>68.9%</span></div>
+            <div><span>Completed</span><meter min="0" max="1" value="0.2963" aria-label="Completed probability"></meter><span>29.6%</span></div>
+            <div><span>In progress</span><meter min="0" max="1" value="0.0148" aria-label="In progress probability"></meter><span>1.5%</span></div>
+          </figure>
+          <p><strong>47.3% lower median latency</strong> in a separate full-depth inference replay on NVIDIA GB10. Across 69 recorded clips, median time fell from 3.41 to 1.79 seconds. The optimized path retained 416 of 417 answers.</p>
+        </div>
+        <div>
+          <p class="meta">Armenian foundation models</p><h3>Ayb</h3>
+          <p>I lead the lab’s work on adapting foundation models for Armenian and coauthored the Ayb release report. For Ayb, our team expanded the tokenizer’s Armenian vocabulary, continued pretraining on Armenian and English, and applied supervised fine-tuning (SFT) for instruction following.</p>
+          <ol class="pipeline" aria-label="Ayb adaptation stages"><li>Tokenizer adaptation</li><li>Continued pretraining</li><li>SFT</li></ol>
+          <p><strong>61.64% on ArmBench</strong> for Ayb-9B at release.</p>
+          <div class="links"><a href="https://huggingface.co/blog/Metric-AI/ayb-05-intro">Release report</a><a href="https://huggingface.co/Metric-AI/Ayb-0.5-9B">9B model</a></div>
+        </div>
+        <div>
+          <p class="meta">Bimanual manipulation</p><h3>RoboEval</h3>
+          <p>I contributed to Metric AI Lab’s entry in the CoRL 2026 Diagnostic Bimanual Challenge. Our system estimated object poses from images and used a scripted controller for each of the eight two-arm tasks.</p>
+          <ol class="pipeline" aria-label="RoboEval policy"><li>Camera observations</li><li>Pose estimate</li><li>Two-arm control</li></ol>
+          <p><strong>Second place at CoRL 2026</strong> with a RoboEval Diagnostic Score of 0.982.</p>
+          <div class="links"><a href="https://robo-eval.github.io/challenge.html">Challenge</a><a href="https://github.com/Metric-AI-Lab/roboeval-bimanual-2026">Code</a><a href="https://huggingface.co/Metric-AI/roboeval-bimanual-2026">Weights</a></div>
+        </div>
+        <div>
+          <p class="meta">Evaluation and retrieval</p><h3>ArmBench-LLM and ATE-2</h3>
+          <p>I helped release ArmBench-LLM to evaluate language models across 24 Armenian tasks. For ATE-2, I helped build Armenian text embeddings and release the benchmark for measuring retrieval quality.</p>
+          <div class="links"><a href="https://huggingface.co/blog/Metric-AI/armbench-llm">ArmBench report</a><a href="https://huggingface.co/blog/Metric-AI/ate-2">ATE-2 project</a><a href="https://huggingface.co/spaces/Metric-AI/ArmBench-TextEmbed">Embedding leaderboard</a></div>
+        </div>
       </div>
     </section>
     <section id="talks" aria-labelledby="talks-heading">
@@ -92,6 +127,15 @@
         <div><h3>Fine-tuning a language model to generate job postings</h3></div>
       </article>
       <p class="links"><a href="https://www.youtube.com/watch?v=E84LgwBWwdE&amp;t=3s">Additional talk recording on YouTube</a></p>
+    </section>
+    <section id="teaching" aria-labelledby="teaching-heading">
+      <h2 id="teaching-heading">Teaching</h2>
+      <article><div class="meta">Yerevan State University</div>
+        <div><h3>Natural Language Processing</h3>
+          <p>I teach how neural language models represent text, from recurrent networks to attention and transformers. We compare encoder-only models such as BERT with decoder-only models such as GPT and Llama, and examine how their training objectives shape what they can do.</p>
+          <div class="links"><a href="https://huggingface.co/learn/llm-course/chapter1/1">Related reading · Hugging Face LLM Course</a></div>
+        </div>
+      </article>
     </section>
     <section id="background" aria-labelledby="background-heading">
       <h2 id="background-heading">Background</h2>
